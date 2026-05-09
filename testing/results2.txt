@@ -1,0 +1,192 @@
+volumeSort + firstFit + horizontalFit:
+	Average score: 30.166666666666668 bins, SD: 1.5331584108120329
+	Average time: 0.9396512070670724 seconds, SD: 0.0663024952267934
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + firstFit + verticalFit:
+	Average score: 19.766666666666666 bins, SD: 1.9945327571990965
+	Average time: 0.7078384334221482 seconds, SD: 0.062247412560308156
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+volumeSort + firstFit + hybridFit:
+	Average score: 25.933333333333334 bins, SD: 1.0806553992619585
+	Average time: 1.0374356985092164 seconds, SD: 0.043024356422510915
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + firstFit + bestFit:
+	Average score: 26.9 bins, SD: 1.295882072114429
+	Average time: 1.2259311129028598 seconds, SD: 0.06228245365788805
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + bestFit + horizontalFit:
+	Average score: 29.966666666666665 bins, SD: 1.4967397519467007
+	Average time: 1.3647587265198429 seconds, SD: 0.06641177647178113
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + bestFit + verticalFit:
+	Average score: 19.766666666666666 bins, SD: 1.9945327571990965
+	Average time: 1.0015232847382625 seconds, SD: 0.08690313488849852
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+volumeSort + bestFit + hybridFit:
+	Average score: 26.033333333333335 bins, SD: 1.2172137016162359
+	Average time: 1.4719752319157124 seconds, SD: 0.06638279263358116
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + bestFit + bestFit:
+	Average score: 26.866666666666667 bins, SD: 1.3060425438846859
+	Average time: 1.71035351511091 seconds, SD: 0.11220689444914757
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + firstFit + horizontalFit:
+	Average score: 32 bins, SD: 1.6400168207716022
+	Average time: 1.9964243037626148 seconds, SD: 0.10571606040116503
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + firstFit + verticalFit:
+	Average score: 19.266666666666666 bins, SD: 1.9286109586656033
+	Average time: 1.3439256162693103 seconds, SD: 0.12417007446768388
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+surfaceAreaSort + firstFit + hybridFit:
+	Average score: 25.6 bins, SD: 1.2484473115254693
+	Average time: 1.8938478723789254 seconds, SD: 0.09515498355969769
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + firstFit + bestFit:
+	Average score: 26.5 bins, SD: 1.106407669457548
+	Average time: 2.1271138647571206 seconds, SD: 0.10887572435956386
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + bestFit + horizontalFit:
+	Average score: 31.933333333333334 bins, SD: 1.5742175578808126
+	Average time: 2.5456585723906757 seconds, SD: 0.12260768589956078
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + bestFit + verticalFit:
+	Average score: 19.266666666666666 bins, SD: 1.9286109586656033
+	Average time: 1.69494664426893 seconds, SD: 0.18109543490577631
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+surfaceAreaSort + bestFit + hybridFit:
+	Average score: 25.766666666666666 bins, SD: 1.2780193008453875
+	Average time: 2.38268517802159 seconds, SD: 0.14977540102095988
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + bestFit + bestFit:
+	Average score: 26.433333333333334 bins, SD: 1.19433528860584
+	Average time: 2.645884712412953 seconds, SD: 0.15342720057098433
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + firstFit + horizontalFit:
+	Average score: 29.9 bins, SD: 1.6887048699909153
+	Average time: 3.0306625278666615 seconds, SD: 0.2585338937187101
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + firstFit + verticalFit:
+	Average score: 19.833333333333332 bins, SD: 2.0356026530046427
+	Average time: 2.110937101704379 seconds, SD: 0.1964181362680442
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+randomSort + firstFit + hybridFit:
+	Average score: 26 bins, SD: 1.1141720290623112
+	Average time: 2.983857638699313 seconds, SD: 0.21538624907925977
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + firstFit + bestFit:
+	Average score: 26.933333333333334 bins, SD: 1.1426929274467317
+	Average time: 3.1345704139520723 seconds, SD: 0.1539573045582226
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + bestFit + horizontalFit:
+	Average score: 29.766666666666666 bins, SD: 1.3308885632599343
+	Average time: 3.511231332955261 seconds, SD: 0.22190652867123078
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + bestFit + verticalFit:
+	Average score: 20.033333333333335 bins, SD: 2.2358109434191085
+	Average time: 2.4875482376043996 seconds, SD: 0.2584574887847391
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+randomSort + bestFit + hybridFit:
+	Average score: 26 bins, SD: 1.203443335628631
+	Average time: 3.524251963819067 seconds, SD: 0.16418693830705458
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + bestFit + bestFit:
+	Average score: 26.9 bins, SD: 1.1551981469084383
+	Average time: 3.814414948845903 seconds, SD: 0.28287696876577934
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + firstFit + horizontalFit:
+	Average score: 30.166666666666668 bins, SD: 1.5331584108120329
+	Average time: 1.275320386638244 seconds, SD: 0.08152328050800534
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + firstFit + verticalFit:
+	Average score: 19.766666666666666 bins, SD: 1.9945327571990965
+	Average time: 1.0631076086312532 seconds, SD: 0.059659646009673134
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+volumeSort + firstFit + hybridFit:
+	Average score: 25.933333333333334 bins, SD: 1.0806553992619585
+	Average time: 1.246648247477909 seconds, SD: 0.06451451838958408
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + firstFit + bestFit:
+	Average score: 26.9 bins, SD: 1.295882072114429
+	Average time: 1.3318421863019467 seconds, SD: 0.06924043494964373
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + bestFit + horizontalFit:
+	Average score: 29.966666666666665 bins, SD: 1.4967397519467007
+	Average time: 1.3050306846698125 seconds, SD: 0.06954942059525017
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + bestFit + verticalFit:
+	Average score: 19.766666666666666 bins, SD: 1.9945327571990965
+	Average time: 1.022145606825749 seconds, SD: 0.059701294995800194
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+volumeSort + bestFit + hybridFit:
+	Average score: 26.033333333333335 bins, SD: 1.2172137016162359
+	Average time: 1.2102958419670662 seconds, SD: 0.05477983624478366
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+volumeSort + bestFit + bestFit:
+	Average score: 26.866666666666667 bins, SD: 1.3060425438846859
+	Average time: 1.2869556947921714 seconds, SD: 0.09643140499063946
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + firstFit + horizontalFit:
+	Average score: 32 bins, SD: 1.6400168207716022
+	Average time: 1.2285844028616946 seconds, SD: 0.037900874957046755
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + firstFit + verticalFit:
+	Average score: 19.266666666666666 bins, SD: 1.9286109586656033
+	Average time: 1.0148218765233954 seconds, SD: 0.07759554487758298
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+surfaceAreaSort + firstFit + hybridFit:
+	Average score: 25.6 bins, SD: 1.2484473115254693
+	Average time: 1.2001452427357435 seconds, SD: 0.08569790730969808
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + firstFit + bestFit:
+	Average score: 26.5 bins, SD: 1.106407669457548
+	Average time: 1.2650479099402825 seconds, SD: 0.05933726976335102
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + bestFit + horizontalFit:
+	Average score: 31.933333333333334 bins, SD: 1.5742175578808126
+	Average time: 1.266723852728804 seconds, SD: 0.06417642801423114
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + bestFit + verticalFit:
+	Average score: 19.266666666666666 bins, SD: 1.9286109586656033
+	Average time: 1.029716751476129 seconds, SD: 0.1015082649364594
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+surfaceAreaSort + bestFit + hybridFit:
+	Average score: 25.766666666666666 bins, SD: 1.2780193008453875
+	Average time: 1.2068458436677854 seconds, SD: 0.06672481976469002
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+surfaceAreaSort + bestFit + bestFit:
+	Average score: 26.433333333333334 bins, SD: 1.19433528860584
+	Average time: 1.2887509321173032 seconds, SD: 0.0709719628803377
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + firstFit + horizontalFit:
+	Average score: 29.8 bins, SD: 1.4715696522350923
+	Average time: 1.2729051015029351 seconds, SD: 0.06773442112798014
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + firstFit + verticalFit:
+	Average score: 20.1 bins, SD: 2.186951901777827
+	Average time: 1.0878135299930969 seconds, SD: 0.06659779123459894
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+randomSort + firstFit + hybridFit:
+	Average score: 25.9 bins, SD: 1.268993627874548
+	Average time: 1.2704577093323073 seconds, SD: 0.10196968104656438
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + firstFit + bestFit:
+	Average score: 27.033333333333335 bins, SD: 1.1885468767200222
+	Average time: 1.3339504218349854 seconds, SD: 0.06218651493014337
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + bestFit + horizontalFit:
+	Average score: 29.666666666666668 bins, SD: 1.3217891045025334
+	Average time: 1.3053087640553713 seconds, SD: 0.07861284625456157
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + bestFit + verticalFit:
+	Average score: 19.866666666666667 bins, SD: 2.17720689991959
+	Average time: 1.0305507372443874 seconds, SD: 0.06947118715966119
+	Average block ratio: 50.3% blocks packed, SD: 5.100033806514053%
+randomSort + bestFit + hybridFit:
+	Average score: 25.833333333333332 bins, SD: 1.2058287558794354
+	Average time: 1.2140414790560803 seconds, SD: 0.06775245675854896
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
+randomSort + bestFit + bestFit:
+	Average score: 26.966666666666665 bins, SD: 1.2172137016162359
+	Average time: 1.2796233552818497 seconds, SD: 0.05985671798918014
+	Average block ratio: 87.33333333333333% blocks packed, SD: 3.3252776221494376%
