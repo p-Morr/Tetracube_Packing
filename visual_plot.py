@@ -36,12 +36,3 @@ def display_board(board, placed_blocks, board_key):
 
     return fig
 
-#example_board = np.zeros((5, 5, 5), dtype=int)
-#shapes = []
-#example_board, editted_indices = place_block(example_board, transformations.rotateZ(transformations.rotateY(transformations.rotateY(blocks.shape8))), (0,0,0))
-#shapes.append(editted_indices)
-#example_board, editted_indices = place_block(example_board, blocks.shape8, (0,0,0))
-#shapes.append(editted_indices)
-#print(shapes)
-#display_board(example_board, shapes)
-
