@@ -46,7 +46,7 @@ class StartDisplay:
         #table to input dims
         box_table_frame = tk.Frame(self.root, padx=10, pady=10)
         box_table_frame.pack(side=tk.TOP, fill=tk.BOTH, expand=0)
-        for j, header_text in enumerate(["Width(x)", "Depth(y)", "Height(z)"]):
+        for j, header_text in enumerate(["Width(x)", "Length(y)", "Height(z)"]):
             header_label = tk.Label(box_table_frame, text=header_text, font=("Helvetica", 10, "bold"), relief="raised", padx=5, pady=5)
             header_label.grid(row=0, column=j, sticky="nsew")
         for j in range(3):
