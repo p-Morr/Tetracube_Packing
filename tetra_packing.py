@@ -4,8 +4,6 @@ import sys
 import random
 import matplotlib.pyplot as plt
 import ast
-import time
-import statistics
 
 import blocks
 import visual_plot
